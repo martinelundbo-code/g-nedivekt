@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gå ned i vekt – Min måte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Roboto', sans-serif; line-height:1.6; background:#f8f4ef; color:#333; scroll-behavior:smooth;}
+    a { color:#b8916b; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    /* Sticky meny */
+    .navbar {
+      position: sticky;
+      top:0;
+      background:#fff;
+      display:flex;
+      justify-content:center;
+      padding:1rem 0;
+      box-shadow:0 3px 10px rgba(0,0,0,0.1);
+      z-index:1000;
+    }
+    .navbar a {
+      margin:0 1rem;
+      font-weight:700;
+      transition: color 0.2s;
+    }
+    .navbar a:hover { color:#a57d5a; }
+
+    .container { max-width:1000px; margin:auto; padding:2rem; }
+    h1,h2,h3 { margin-bottom:1rem; color:#7a5c40; }
+    h1 { font-size:2.5rem; text-align:center; margin-bottom:2rem; }
+    h2 { font-size:2rem; border-bottom:2px solid #e0d6c9; padding-bottom:0.5rem; margin-top:2rem; }
+    h3 { font-size:1.5rem; margin-top:1.5rem; cursor:pointer; }
+
+    p { margin-bottom:1rem; }
+    ul { padding-left:1.5rem; margin-bottom:1rem; }
+    li { margin-bottom:0.5rem; }
+
+    /* Tips box */
+    .tip { background:#f0e6da; border-left:5px solid #b8916b; padding:1rem; margin:1rem 0; border-radius:5px; }
+
+    /* Seksjoner med pop */
+    section {
+      background:#fff;
+      padding:2rem;
+      margin-bottom:2rem;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease-in-out, background 0.3s;
+    }
+    section:hover { transform: translateY(-5px); background:#fdf6f0; }
+
+    /* Knapper */
+    .button {
+      display:inline-block;
+      background:#b8916b;
+      color:#fff;
+      padding:0.75rem 1.5rem;
+      border-radius:5px;
+      margin-top:1rem;
+      transition: background-color 0.2s;
+    }
+    .button:hover { background:#a57d5a; }
+
+    /* Kollapsbare lister */
+    .collapsible {
+      background-color: #eee;
+      color: #444;
+      cursor: pointer;
+      padding: 0.5rem 1rem;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1rem;
+      margin-bottom:0.5rem;
+      border-radius:5px;
+    }
+    .active, .collapsible:hover { background-color: #ddd; }
+    .content {
+      padding: 0 1rem;
+      display: none;
+      overflow: hidden;
+      background-color: #f9f9f9;
+      border-radius:5px;
+      margin-bottom:1rem;
+    }
+
+    @media(max-width:768px){
+      h1 { font-size:2rem; }
+      h2 { font-size:1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky meny -->
+  <div class="navbar">
+    <a href="#kaloriunderskudd">Kaloriunderskudd</a>
+    <a href="#metode">Min metode</a>
+    <a href="#fare">Fare ved for lite mat</a>
+    <a href="#maalvekt">Etter målvekt</a>
+    <a href="#tilskudd">Tilskudd</a>
+    <a href="#matvalg">Matvalg</a>
+  </div>
+
+  <div class="container">
+    <h1>Gå ned i vekt – Min måte</h1>
+
+    <!-- Kaloriunderskudd -->
+    <section id="kaloriunderskudd">
+      <h2>Det første du må vite om vektnedgang</h2>
+      <p>For å gå ned i vekt må kroppen være i kaloriunderskudd.</p>
+      <div class="tip">👉 Kaloriunderskudd = du spiser færre kalorier enn kroppen din forbrenner.</div>
+
+      <button class="collapsible">Hva avgjør hvor mye du forbrenner?</button>
+      <div class="content">
+        <ul>
+          <li>Kjønn</li>
+          <li>Alder</li>
+          <li>Høyde og vekt</li>
+          <li>Aktivitetsnivå</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">BMR og TDEE</button>
+      <div class="content">
+        <p>BMR = kalorier kroppen bruker på hvile (pust, hjerteslag, hjerneaktivitet)</p>
+        <p>TDEE = total kaloriforbrenning inkludert aktivitet.</p>
+      </div>
+    </section>
+
+    <!-- Min metode -->
+    <section id="metode">
+      <h2>Dette funket for meg</h2>
+      <ul>
+        <li><strong>16:8 Intermittent Fasting</strong> – 16 timer faste, spisevindu 8 timer</li>
+        <li><strong>Sett deg mål</strong> – klær eller events du gleder deg til</li>
+        <li><strong>Vær obs på skjulte kalorier</strong> – smør, olje, sukker</li>
+        <li><strong>Drikk kalorifritt</strong> – f.eks. Pepsi Max</li>
+        <li><strong>Vei maten</strong> – bruk matvekt og app (Lifesum)</li>
+        <li><strong>Vær aktiv</strong> – 10 000 skritt daglig</li>
+        <li><strong>Ikke dropp mat du elsker</strong> – pizza, brød, pasta og snacks er ok innen mengde</li>
+        <li><strong>Reduser alkohol</strong> – kaloririkt og trigge overspising</li>
+        <li><strong>Ha realistiske forventninger</strong> – små endringer over tid gir langvarig suksess</li>
+      </ul>
+    </section>
+
+    <!-- Fare -->
+    <section id="fare">
+      <h2>Hvorfor for lavt kaloriinntak kan være skadelig</h2>
+      <ul>
+        <li><strong>Vitamin- og mineralmangel</strong> – hårtap, hudproblemer, lav energi, svekket immunforsvar</li>
+        <li><strong>Redusert forbrenning</strong> – metabolsk tilpasning</li>
+        <li><strong>Rask vektnedgang</strong> – løs hud</li>
+        <li><strong>Tap av muskelmasse</strong> – reduserer forbrenning</li>
+        <li><strong>Hormonelle forstyrrelser</strong> – menstruasjon, energi, søvn, humør</li>
+        <li><strong>Psykiske og sosiale konsekvenser</strong> – sult, irritasjon, konstant fokus på mat</li>
+      </ul>
+    </section>
+
+    <!-- Etter målvekt -->
+    <section id="maalvekt">
+      <h2>Etter målvekt</h2>
+      <ul>
+        <li>Kroppen har lavere BMR – kaloribehovet er lavere</li>
+        <li>Øk kalorier gradvis: 50–100 kcal per uke</li>
+        <li>Fortsett å være aktiv</li>
+        <li>Ikke dropp favorittmat – balanse og mengde teller</li>
+        <li>Følg med på kroppen – juster kalorier hvis vekten endrer seg</li>
+      </ul>
+    </section>
+
+    <!-- Tilskudd -->
+    <section id="tilskudd">
+      <h2>Mine favoritt-tilskudd</h2>
+      <ul>
+        <li>Kollagen – hud, hår, negler</li>
+        <li>Vitamin D – bein, immunforsvar, energi</li>
+        <li>Multivitamin – forebygger mangler</li>
+        <li>Omega-3 – hjerte, hjerne, ledd og hud</li>
+        <li>Magnesium – muskler, søvn og energi</li>
+      </ul>
+    </section>
+
+    <!-- Matvalg -->
+    <section id="matvalg">
+      <h2>Matvalg under kaloriunderskudd</h2>
+
+      <button class="collapsible">Meieriprodukter og alternativer</button>
+      <div class="content">
+        <ul>
+          <li>Gresk yoghurt, Skyr, Cottage cheese</li>
+          <li>Mandelmelk eller annen plantebasert melk uten sukker</li>
+          <li>Philadelphia light</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Kjøtt og fjærfe</button>
+      <div class="content">
+        <ul>
+          <li>Kyllingbryst, Kalkunbryst, Kyllingskinke / kalkunpålegg</li>
+          <li>Magert storfekjøtt</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Fisk og sjømat</button>
+      <div class="content">
+        <ul>
+          <li>Laks, Reker, Skalldyr, Tunfisk</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Vegetabilske proteinkilder</button>
+      <div class="content">
+        <ul>
+          <li>Linser, Kikerter, Bønner, Tofu</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Egg og eggprodukter</button>
+      <div class="content">
+        <ul>
+          <li>Hele egg, Eggehviter</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Grønnsaker</button>
+      <div class="content">
+        <ul>
+          <li>Brokkoli, Blomkål, Squash, Spinat, Salatblader, Agurk, Paprika, Sopp, Tomat</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Frukt og bær</button>
+      <div class="content">
+        <ul>
+          <li>Jordbær, Blåbær, Bringebær, Vannmelon, De fleste typer frukt med lavt kaloriinnhold</li>
+        </ul>
+      </div>
+
+      <button class="collapsible">Nøtter og frø</button>
+      <div class="content">
+        <ul>
+          <li>Mandler, Valnøtter, Chiafrø, Linfrø, Gresskarkjerner (bruk små mengder)</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Collapsible lister
+    const coll = document.querySelectorAll(".collapsible");
+    coll.forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("active");
+        const content = btn.nextElementSibling;
+        content.style.display = content.style.display === "block" ? "none" : "block";
+      });
+    });
+  </script>
+</body>
+</html>
